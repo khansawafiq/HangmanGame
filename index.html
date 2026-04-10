@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hangman Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>🎯 Hangman Game 🎯</h1>
+    <p class="subtitle">Tebak kata sebelum manusia lidi digantung!</p>
+
+    <div id="themeSelection" class="theme-selection">
+      <h3>Pilih Tema:</h3>
+      <button onclick="pilihTema('buah')">Buah</button>
+      <button onclick="pilihTema('hewan')">Hewan</button>
+      <button onclick="pilihTema('makanan')">Makanan</button>
+    </div>
+
+    <div id="game" class="game" style="display: none;">
+      <p id="themeInfo" class="theme-info"></p>
+      <pre id="hangman" class="hangman"></pre>
+      <p id="word" class="word"></p>
+      <p class="letters">Tebakan kamu: <span id="letters">-</span></p>
+      <p class="lives">❤️ Sisa Nyawa: <span id="lives">6</span></p>
+
+      <input type="text" id="guessInput" maxlength="1" placeholder="Masukkan huruf" />
+      <button onclick="tebakHuruf()">Tebak</button>
+
+      <p id="message" class="message"></p>
+      <button id="playAgain" class="playAgain" style="display:none;" onclick="mainLagi()">Main Lagi</button>
+    </div>
+  </div>
+
+  <footer>Khansa Wafiqotul Qisthi</footer>
+  <script src="script.js"></script>
+</body>
+</html>
