@@ -1,5 +1,7 @@
 body {
   background: linear-gradient(135deg, #ffd6e0, #c1e3ff);
+  min-height: 100vh;
+  margin: 0;
   font-family: 'Quicksand', sans-serif;
   color: #4b4b4b;
   text-align: center;
